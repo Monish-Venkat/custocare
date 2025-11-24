@@ -1,0 +1,11 @@
+flask==3.0.3
+flask-cors==4.0.1
+flask-jwt-extended==4.6.0
+flask-sqlalchemy==3.1.1
+flask-bcrypt==1.0.1
+python-dotenv==1.0.1
+requests==2.32.3
+imapclient==3.0.1
+beautifulsoup4==4.12.3
+scikit-learn==1.5.2
+joblib==1.4.2
