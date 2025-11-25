@@ -9,3 +9,4 @@ imapclient==3.0.1
 beautifulsoup4==4.12.3
 scikit-learn==1.5.2
 joblib==1.4.2
+pandas
